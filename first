@@ -1,0 +1,5 @@
+This is the first file to see how the brances and the main works together among the github
+Yeah, oK?
+int i = 2, j= 3;
+for (int k= 3; k<10; k++)
+printf("%d", i+j);
